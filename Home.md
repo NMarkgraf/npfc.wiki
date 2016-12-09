@@ -6,21 +6,19 @@
 
 Things I like to add:
 - Generate special frame-pages with information about a dozent. 
-    Something like:
+  Something like:
  
 ```markdown
 ## {.dozentpage email=nmarkgraf@hotmail.com}
 ```
-
-    This could be useful for FOM presentations
+  This could be useful for FOM presentations
 
 - Generate special frame-pages for module descriptions.
-    Something like:
+  Something like:
 ```markdown
 ## {.moduledesc }
 ```
-
-    This should generate a proper module description page like the ones made by the FOM PP templates.
+  This should generate a proper module description page like the ones made by the FOM PP templates.
 
 
    
